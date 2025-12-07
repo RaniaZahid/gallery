@@ -1,0 +1,39 @@
+/*Name this external file gallery.css*/
+body{
+		margin: 2%;
+		border: 1px solid black;
+		background-color: #315a5e;
+}
+#image {
+    display: flex;
+    justify-content: center;   /* horizontal center */
+    align-items:end;       /* vertical center */
+    text-align: center;
+    padding: 10px;
+
+    width: 240px;
+    height: 325px;
+    border: 5px solid black;
+    margin: 0 auto;
+    background-image: url('IMG-20251207-WA0007.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: rgb(32, 60, 47);
+}
+
+
+.preview{
+		width:10%;
+		margin-left:17%;
+    margin-top:5%;
+    border: 5px solid black;
+    filter: blur(2px);
+}
+img{
+		height: 150px;
+        width: 150px;
+
+  
+
+
+}
